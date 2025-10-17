@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAST - Fakultas Sains dan Teknologi | UNPRI</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a',
+                        accent: '#facc15',
+                        secondary: '#38bdf8',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Feather -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans scroll-smooth">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/20 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+            <!-- Logo + Nama -->
+            <a href="#" class="flex items-center gap-3 text-2xl font-bold text-white drop-shadow-lg">
+                <!-- Logo UNPRI -->
+                <img src="assets/img/fastt.png" alt="Logo UNPRI" class="w-13 h-12 object-contain drop-shadow-md transition-transform hover:scale-105">
+                <span>FAST UNPRI</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <ul class="hidden md:flex space-x-8 text-gray-100 font-medium">
+                <li><a href="#profil" class="hover:text-accent transition">Profil</a></li>
+                <li><a href="#program" class="hover:text-accent transition">Program</a></li>
+                <li><a href="#fasilitas" class="hover:text-accent transition">Fasilitas</a></li>
+                <li><a href="#kontak" class="hover:text-accent transition">Kontak</a></li>
+            </ul>
+
+            <!-- Tombol Mobile -->
+            <button id="menu-btn" class="md:hidden text-white">
+      <i data-feather="menu"></i>
+    </button>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden bg-primary/95 md:hidden text-center">
+            <ul class="py-4 space-y-4 text-white font-medium">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#program">Program</a></li>
+                <li><a href="#fasilitas">Fasilitas</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <!-- Hero -->
+    <section class="relative h-screen flex items-center justify-center text-center text-white overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1600&q=80" class="absolute w-full h-full object-cover brightness-[0.45]" alt="Campus Background">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary/80 to-secondary/70"></div>
+
+        <div class="relative z-10 px-6 max-w-2xl" data-aos="zoom-in">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+                Fakultas Sains dan Teknologi <span class="text-accent block">UNPRI</span>
+            </h1>
+            <p class="text-lg md:text-xl mt-4 text-gray-200">
+                Membentuk generasi digital unggul, kreatif, dan adaptif menghadapi era industri 5.0
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+            </div>
+        </div>
+
+        <div class="absolute w-[500px] h-[500px] bg-secondary/30 rounded-full blur-3xl top-0 left-0 animate-pulse"></div>
+        <div class="absolute w-[400px] h-[400px] bg-accent/20 rounded-full blur-3xl bottom-0 right-0 animate-pulse"></div>
+    </section>
+
+    <!-- Visi dan Misi FAST UNPRI -->
+    <section id="visi-misi" class="py-28 bg-gray-50 text-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-secondary/10 to-accent/5"></div>
+        <div class="relative z-10 max-w-6xl mx-auto px-6">
+
+            <!-- Logo UNPRI -->
+            <div class="flex flex-col items-center mb-10" data-aos="zoom-in">
+                <img src="assets/img/fastt.png" alt="Logo Universitas Prima Indonesia" class="w-64 md:w-72 mb-4 transition-transform duration-500 hover:scale-105">
+                <h3 class="text-xl font-semibold text-primary tracking-wide">Fakultas Sains dan Teknologi</h3>
+                <p class="text-gray-600 text-sm">Universitas Prima Indonesia (UNPRI)</p>
+            </div>
+
+            <!-- Judul & Deskripsi -->
+            <h2 class="text-4xl font-bold text-primary mt-8 mb-6" data-aos="fade-up">Visi & Misi FAST UNPRI</h2>
+            <p class="text-gray-700 text-lg max-w-3xl mx-auto mb-16" data-aos="fade-up" data-aos-delay="150">
+                FAST UNPRI berkomitmen menjadi fakultas unggulan di bidang sains dan teknologi yang inovatif, berdaya saing global, serta berperan aktif dalam pengembangan ilmu pengetahuan dan penerapan teknologi bagi masyarakat.
+            </p>
+
+            <!-- Isi Visi dan Misi -->
+            <div class="grid md:grid-cols-2 gap-10 text-left">
+
+                <!-- Visi -->
+                <div class="bg-white/90 backdrop-blur-md p-8 rounded-2xl shadow-lg hover:-translate-y-1 hover:shadow-2xl transition" data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-primary mb-4 flex items-center gap-2">
+                        <i data-feather="eye" class="text-accent w-7 h-7"></i> Visi
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Menjadi fakultas yang unggul dan berintegritas dalam pendidikan, penelitian, serta pengabdian masyarakat berbasis sains dan teknologi, guna mencetak generasi yang inovatif, kompeten, dan beretika di era digital global.
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div class="bg-white/90 backdrop-blur-md p-8 rounded-2xl shadow-lg hover:-translate-y-1 hover:shadow-2xl transition" data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold text-primary mb-4 flex items-center gap-2">
+                        <i data-feather="target" class="text-green-500 w-7 h-7"></i> Misi
+                    </h3>
+                    <ul class="list-disc ml-6 text-gray-700 space-y-2">
+                        <li>Menyelenggarakan pendidikan berkualitas di bidang sains dan teknologi berbasis riset dan inovasi.</li>
+                        <li>Mengembangkan penelitian aplikatif yang berkontribusi pada kemajuan ilmu pengetahuan dan industri.</li>
+                        <li>Menjalin kemitraan strategis dengan dunia usaha, industri, dan institusi global.</li>
+                        <li>Mendorong penerapan teknologi untuk kesejahteraan dan pembangunan berkelanjutan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pimpinan Fakultas -->
+    <section id="pimpinan" class="py-24 bg-gray-50 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-accent/5"></div>
+        <div class="relative z-10 max-w-6xl mx-auto px-6">
+            <h3 class="text-4xl font-bold text-primary mb-12" data-aos="fade-up">Pimpinan Fakultas</h3>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-10 justify-center" data-aos="fade-up" data-aos-delay="100">
+
+                <!-- Rektor -->
+                <div class="bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-6 hover:-translate-y-2 hover:shadow-2xl transition">
+                    <div class="relative w-36 h-36 mx-auto mb-4">
+                        <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=400&q=80" class="rounded-full w-full h-full object-cover border-4 border-accent shadow-md">
+                    </div>
+                    <h4 class="font-bold text-lg text-primary">Dr. Ir. Ahmad Saputra, M.Eng</h4>
+                    <p class="text-gray-500 text-sm mt-1">Rektor Universitas Prima Indonesia</p>
+                </div>
+
+                <!-- Wakil Rektor I -->
+                <div class="bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-6 hover:-translate-y-2 hover:shadow-2xl transition">
+                    <div class="relative w-36 h-36 mx-auto mb-4">
+                        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=80" class="rounded-full w-full h-full object-cover border-4 border-blue-400 shadow-md">
+                    </div>
+                    <h4 class="font-bold text-lg text-primary">Prof. Dr. Rina Kurnia, M.Si</h4>
+                    <p class="text-gray-500 text-sm mt-1">Wakil Rektor I Bidang Akademik</p>
+                </div>
+
+                <!-- Wakil Rektor II -->
+                <div class="bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-6 hover:-translate-y-2 hover:shadow-2xl transition">
+                    <div class="relative w-36 h-36 mx-auto mb-4">
+                        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" class="rounded-full w-full h-full object-cover border-4 border-green-400 shadow-md">
+                    </div>
+                    <h4 class="font-bold text-lg text-primary">Dr. Andi Pratama, M.Kom</h4>
+                    <p class="text-gray-500 text-sm mt-1">Wakil Rektor II Bidang Riset dan Inovasi</p>
+                </div>
+
+                <!-- Wakil Rektor III -->
+                <div class="bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-6 hover:-translate-y-2 hover:shadow-2xl transition">
+                    <div class="relative w-36 h-36 mx-auto mb-4">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" class="rounded-full w-full h-full object-cover border-4 border-purple-400 shadow-md">
+                    </div>
+                    <h4 class="font-bold text-lg text-primary">Dr. Evi Lestari, M.Pd</h4>
+                    <p class="text-gray-500 text-sm mt-1">Wakil Rektor III Bidang Kemahasiswaan</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Program Studi -->
+    <section id="program" class="bg-gradient-to-br from-primary to-secondary py-24 text-white text-center">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-10" data-aos="fade-up">Program Studi</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Teknik Informatika -->
+                <a href="/informatika.html" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in">
+                    <i data-feather="code" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Teknik Informatika</h3>
+                    <p class="text-gray-200">Belajar software engineering, AI, dan sistem cerdas modern.</p>
+                </a>
+
+
+                <!-- Sistem Informasi -->
+                <a href="/sistem-informasi.html" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="100">
+                    <i data-feather="database" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Sistem Informasi</h3>
+                    <p class="text-gray-200">Integrasi teknologi dengan strategi bisnis dan manajemen digital.</p>
+                </a>
+
+                <!-- Teknik Elektro -->
+                <a href="{{ url('/teknik-elektro') }}" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="200">
+                    <i data-feather="zap" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Teknik Elektro</h3>
+                    <p class="text-gray-200">Fokus pada sistem tenaga, robotika, dan teknologi kontrol cerdas.</p>
+                </a>
+
+                <!-- Teknik Industri -->
+                <a href="{{ url('/teknik-industri') }}" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="300">
+                    <i data-feather="settings" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Teknik Industri</h3>
+                    <p class="text-gray-200">Meningkatkan efisiensi sistem manufaktur dan manajemen produksi modern.</p>
+                </a>
+
+                <!-- Desain Komunikasi Visual -->
+                <a href="{{ url('/dkv') }}" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="400">
+                    <i data-feather="image" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Desain Komunikasi Visual</h3>
+                    <p class="text-gray-200">Kreativitas visual dalam desain grafis, multimedia, dan branding digital.</p>
+                </a>
+
+                <!-- Arsitektur -->
+                <a href="{{ url('/arsitektur') }}" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="500">
+                    <i data-feather="home" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Arsitektur</h3>
+                    <p class="text-gray-200">Perancangan ruang dan bangunan yang fungsional, estetik, dan berkelanjutan.</p>
+                </a>
+
+                <!-- Rekayasa Sipil -->
+                <a href="{{ url('/rekayasa-sipil') }}" class="bg-white/10 backdrop-blur-lg p-8 rounded-xl shadow-lg hover:scale-105 transition block" data-aos="zoom-in" data-aos-delay="600">
+                    <i data-feather="tool" class="w-10 h-10 text-accent mx-auto mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Rekayasa Sipil</h3>
+                    <p class="text-gray-200">Membangun infrastruktur tangguh dengan teknologi teknik sipil modern.</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Fasilitas -->
+    <section id="fasilitas" class="py-24 text-center bg-white">
+        <h2 class="text-4xl font-bold text-primary mb-10" data-aos="fade-up">Fasilitas Kampus</h2>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+            <div class="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=900&q=60" class="h-64 w-full object-cover">
+                <p class="bg-primary text-white py-3 font-semibold">Laboratorium Komputer</p>
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=900&q=60" class="h-64 w-full object-cover">
+                <p class="bg-primary text-white py-3 font-semibold">Perpustakaan Digital</p>
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=60" class="h-64 w-full object-cover">
+                <p class="bg-primary text-white py-3 font-semibold">Ruang Seminar Interaktif</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HUBUNGI KAMI -->
+    <section id="kontak" class="bg-gradient-to-b from-[#0b1221] to-[#132a44] text-white py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-white/5 backdrop-blur-md"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-10 items-center">
+
+                <!-- Logo -->
+                <div class="flex justify-center md:justify-start">
+                    <img src="assets/img/fastt.png" alt="Logo UNPRI" class="w-29 h-auto drop-shadow-lg hover:scale-105 transition-transform duration-300">
+                </div>
+
+                <!-- Kontak Tengah -->
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-3 text-yellow-400">Hubungi Kami</h2>
+                    <p class="text-gray-300 text-base mb-5 leading-relaxed">
+                        Kami siap membantu menjawab pertanyaan Anda seputar Fakultas Sains dan Teknologi UNPRI.
+                    </p>
+                    <a href="mailto:info@unpri.ac.id" class="inline-block bg-yellow-400 text-primary font-semibold px-6 py-3 rounded-lg hover:bg-yellow-300 transition">
+          Kirim Email
+        </a>
+                </div>
+
+                <!-- Lokasi Kampus -->
+                <div class="text-center md:text-right">
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-3">Lokasi Kampus</h3>
+                    <p class="text-gray-300">Jl. Sekip No. 12, Medan</p>
+                    <p>
+                        <span class="text-gray-400">Email:</span>
+                        <a href="mailto:info@unpri.ac.id" class="text-yellow-300 hover:underline">info@unpri.ac.id</a>
+                    </p>
+                    <p class="text-gray-300">Telp: (061) 123-456</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0a162a] text-gray-300 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-blue-900/20 to-transparent"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-6 py-8">
+            <div class="h-[1px] bg-white/10 mb-6"></div>
+
+            <p class="text-base md:text-lg font-medium text-white tracking-wide">
+                &copy; 2025 <span class="text-yellow-400 font-semibold">FAST</span> – Fakultas Sains dan Teknologi |
+                <span class="text-yellow-400 font-semibold">Universitas Prima Indonesia</span>
+            </p>
+
+            <p class="text-sm text-gray-400 mt-2">
+                Didesain dengan <span class="text-pink-500">❤️</span> oleh Tim Sistem Informasi UNPRI
+            </p>
+        </div>
+    </footer>
+
+    <!-- Fullscreen Loading Screen -->
+    <div id="loading-screen" class="fixed inset-0 flex items-center justify-center bg-[#0b1221] z-[9999] transition-opacity duration-700">
+        <img src="assets/img/loading-fast.gif" alt="Loading..." class="w-full h-full object-cover animate-fadeIn">
+    </div>
+
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out;
+        }
+    </style>
+
+    <script>
+        // Hilangkan loading setelah halaman selesai dimuat
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('loading-screen');
+            setTimeout(() => {
+                loader.classList.add('opacity-0');
+                setTimeout(() => loader.style.display = 'none', 600); // Delay untuk memudarkan
+            }, 3000); // Tampilkan loading screen selama 3 detik
+        });
+    </script>
+
+
+
+
+
+    <!-- Script -->
+    <script>
+        feather.replace();
+        document.getElementById('menu-btn').onclick = () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        };
+    </script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            duration: 1000,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+</body>
+
+</html>
